@@ -3,12 +3,14 @@
 ## Configuración Inicial (5 minutos)
 
 ### 1. Autenticación
+
 ```bash
 # Autenticarse con GitKraken y proveedores
 gk auth login
 ```
 
 ### 2. Verificar configuración
+
 ```bash
 # Ver estado de autenticación
 gk auth status
@@ -20,6 +22,7 @@ gk provider list
 ## Tu Primer Work Item (10 minutos)
 
 ### 1. Crear un Work Item
+
 ```bash
 # Navegar a tu repositorio
 cd /ruta/a/tu/proyecto
@@ -29,6 +32,7 @@ gk work create "Implementar nueva funcionalidad X"
 ```
 
 ### 2. Realizar cambios
+
 ```bash
 # Hacer tus cambios normalmente
 echo "nuevo código" >> archivo.js
@@ -38,6 +42,7 @@ gk status  # equivale a 'git status'
 ```
 
 ### 3. Commit con IA
+
 ```bash
 # Commit inteligente con mensaje generado por IA
 gk work commit --ai
@@ -47,6 +52,7 @@ gk work commit -m "Mi mensaje personalizado"
 ```
 
 ### 4. Push y Pull Request
+
 ```bash
 # Subir cambios
 gk work push
@@ -87,6 +93,7 @@ gk work pr create --ai
 ## Comandos Esenciales
 
 ### Gestión de Work Items
+
 ```bash
 gk work list              # Listar work items activos
 gk work switch <id>       # Cambiar de work item
@@ -94,6 +101,7 @@ gk work close <id>        # Cerrar work item
 ```
 
 ### Git Passthrough
+
 ```bash
 gk status                 # git status
 gk log                    # git log
@@ -102,6 +110,7 @@ gk checkout main          # git checkout main
 ```
 
 ### Integración con Proveedores
+
 ```bash
 gk github issues list     # Listar issues de GitHub
 gk jira issues list       # Listar issues de Jira
@@ -111,6 +120,7 @@ gk work create --from-issue <issue-id>  # Crear work item desde issue
 ## Configuración Rápida para Equipos
 
 ### Configurar workspace de equipo
+
 ```bash
 # Configurar directorio base para proyectos
 gk config set workspace.base "/ruta/a/proyectos"
@@ -125,7 +135,9 @@ gk config set work.auto-push true
 ## Consejos de Productividad
 
 ### 1. Aliases útiles
+
 Agrega a tu `.bashrc` o `.zshrc`:
+
 ```bash
 alias gks="gk status"
 alias gkl="gk log --oneline -10"
@@ -133,12 +145,14 @@ alias gkwl="gk work list"
 ```
 
 ### 2. Integración con VS Code
+
 ```bash
 # Abrir VS Code con contexto del work item
 gk work open --editor code
 ```
 
 ### 3. Automatización
+
 ```bash
 # Crear script para flujo completo
 gk work create "Mi tarea" && \
@@ -157,7 +171,7 @@ gk work pr create --ai
 ## ¿Problemas?
 
 - 📖 [Troubleshooting](../README.md#troubleshooting)
-- 📧 Soporte: rojort.os@kelleretoro.com
+- 📧 Soporte: <rojort.os@kelleretoro.com>
 - 🐛 [Reportar Bug](https://github.com/Kelleretoro/gk-cli-branding/issues)
 
 ---
