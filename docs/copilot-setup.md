@@ -7,9 +7,11 @@ This document explains how this repository is configured for optimal use with Gi
 This repository uses multiple instruction files to configure GitHub Copilot coding agent:
 
 ### `.instructions.md` (Root Level)
+
 The newer format for Copilot instructions (supported since July 2025). This file is read first by Copilot and serves as the primary instruction source.
 
 ### `.github/copilot-instructions.md`
+
 Alternative location for Copilot instructions, maintained for compatibility. Both files contain the same comprehensive instructions that include:
 
 - **How to Work on Issues**: Step-by-step workflow guidance
@@ -23,26 +25,31 @@ Alternative location for Copilot instructions, maintained for compatibility. Bot
 ## Best Practices Implemented
 
 ### ✅ Clear Project Context
+
 - Documented that this is a documentation/branding repository (not source code)
 - Explained the dual purpose: personal branding + GitKraken CLI documentation
 - Listed key files and their purposes
 
 ### ✅ Explicit Task Guidelines
+
 - "How to Work on Issues" section provides clear workflow
 - Emphasis on minimal changes and consistency
 - Requirements for bilingual content synchronization
 
 ### ✅ Build & Test Instructions
+
 - Documented validation commands (markdownlint, shellcheck, pandoc)
 - Explained manual review requirements
 - Listed GitHub Actions workflows
 
 ### ✅ Security Guardrails
+
 - **What to Protect**: Personal info, brand assets, licenses
 - **What NOT to Change**: Brand colors, artist name, contact info, hashtags
 - **Safe Changes**: Documentation improvements, typo fixes, broken links
 
 ### ✅ Domain-Specific Guidance
+
 - Bilingual content handling (Spanish primary, English secondary)
 - Special character preservation (•K e l £ ə r•)
 - Multiple format variant synchronization

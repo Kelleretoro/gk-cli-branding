@@ -13,6 +13,7 @@ When assigned a task or issue in this repository:
 7. **Update both languages** - Keep Spanish and English versions synchronized
 
 ## Overview
+
 This repository is a **branding and documentation** fork of the GitKraken CLI (`gk-cli`) project, maintained by **Keller** (Oscar Rojas Ortiz). It combines:
 
 - **Personal branding materials** for Keller/KellerEToro photography and creative work
@@ -23,6 +24,7 @@ This repository is a **branding and documentation** fork of the GitKraken CLI (`
 This repository does **not contain source code** for the CLI tool itself—it focuses on branding, documentation, and presentation materials.
 
 ## Repository Structure
+
 - `/` (root): Main documentation files including README.md and multiple branding report variants
 - `/.github/`: GitHub configuration, issue templates, PR templates, and these Copilot instructions
 - `/docs/`: Additional documentation (installation guides, quick-start, README)
@@ -32,16 +34,18 @@ This repository does **not contain source code** for the CLI tool itself—it fo
 - `export-paquete.sh`: Shell script for exporting branding materials
 
 ## Branding Information
+
 - **Artist Name:** •K e l £ ə r• (Keller)
 - **Alter Ego:** Extraterrestrial ▲ ET
 - **Real Name:** Oscar Rojas Ortiz (ORO)
 - **Brand:** KellerEToro - Photography and creative content from México
-- **Contact:** rojort.os@kelleretoro.com
+- **Contact:** <rojort.os@kelleretoro.com>
 - **Social:** Instagram <a href="https://instagram.com/kelleretoro">@kelleretoro</a>, Facebook <a href="https://facebook.com/kelleretoroph">kelleretoroph</a>
 - **Brand Colors:** #8dffe9, #4bfbd6, #283431, #01f8fe, #2a302b
 - **Hashtags:** #KellerOjo, #kellerETojo, #kellerEToro
 
 ## Content Guidelines
+
 When working with this repository:
 
 1. **Language:** Content is bilingual (Spanish primary, English secondary). Maintain both languages when editing documentation.
@@ -51,6 +55,7 @@ When working with this repository:
 5. **License:** Respect dual licensing: BSD 3-Clause for software content, CC BY-ND 4.0 for images/logos/colors.
 
 ## Key Files
+
 - `README.md`: Main documentation combining branding and CLI information
 - `keller-branding-report.md`: Visual branding report with HTML elements
 - `keller-branding-report-puro.md`: Pure Markdown version (maximum compatibility)
@@ -59,7 +64,9 @@ When working with this repository:
 - `docs/`: Structured documentation for different topics
 
 ## GitKraken CLI Integration
+
 This repository documents the `gk-cli` tool, which provides:
+
 - **Work Items:** Group changes across multiple repositories
 - **AI-powered commits:** Generate commit messages with AI (`gk work commit --ai`)
 - **AI-powered PRs:** Create pull requests with AI (`gk work pr create --ai`)
@@ -67,6 +74,7 @@ This repository documents the `gk-cli` tool, which provides:
 - **MCP server:** Advanced automation and LLM integrations
 
 Common workflows documented here:
+
 ```bash
 gk auth login
 gk work create "Feature X"
@@ -76,6 +84,7 @@ gk work pr create --ai
 ```
 
 ## Contribution Patterns
+
 - **Documentation updates:** Follow existing structure and maintain bilingual content
 - **Branding changes:** Get approval from Keller before modifying brand elements
 - **Format exports:** Use Pandoc for generating PDFs and other formats from Markdown
@@ -87,6 +96,7 @@ gk work pr create --ai
 This is a **documentation-only repository** with no source code to build or compile.
 
 ### Validation Commands
+
 ```bash
 # Check markdown formatting (if markdownlint is available)
 markdownlint *.md docs/*.md
@@ -102,6 +112,7 @@ pandoc keller-branding-report-puro.md -o keller-branding-report.pdf
 ```
 
 ### Testing
+
 - No automated test suite exists for documentation
 - Manual review is required for:
   - Bilingual content accuracy (Spanish & English)
@@ -110,6 +121,7 @@ pandoc keller-branding-report-puro.md -o keller-branding-report.pdf
   - Format exports (PDF, DOCX, HTML, etc.)
 
 ### GitHub Actions
+
 - **attest-documents.yml**: Attests document provenance using Sigstore
 - Runs on: pushes to main, PRs, and manual triggers
 - Monitors: Markdown, HTML, PDF, JSON files
@@ -117,12 +129,14 @@ pandoc keller-branding-report-puro.md -o keller-branding-report.pdf
 ## Security Considerations
 
 ### What to Protect
+
 - **Personal Information:** Email, phone number, social media links must remain accurate
 - **Brand Assets:** Logo URLs, color codes, hashtags are part of the brand identity
 - **License Terms:** Dual licensing (BSD 3-Clause for software, CC BY-ND 4.0 for images/logos/colors)
 - **Attribution:** Always maintain credit to Keller/Oscar Rojas Ortiz
 
 ### What NOT to Change
+
 - ❌ Brand colors: #8dffe9, #4bfbd6, #283431, #01f8fe, #2a302b
 - ❌ Artist name formatting: "•K e l £ ə r•"
 - ❌ Contact information without explicit approval
@@ -132,6 +146,7 @@ pandoc keller-branding-report-puro.md -o keller-branding-report.pdf
 - ❌ License files or terms
 
 ### Safe Changes
+
 - ✅ Fixing typos in documentation text
 - ✅ Improving documentation clarity
 - ✅ Adding new documentation sections
@@ -142,6 +157,7 @@ pandoc keller-branding-report-puro.md -o keller-branding-report.pdf
 ## AI-Specific Guidance
 
 ### Working with Bilingual Content
+
 - **Primary Language:** Spanish (official documentation and branding)
 - **Secondary Language:** English (for international reach)
 - When editing, update BOTH language versions to maintain parity
@@ -149,11 +165,13 @@ pandoc keller-branding-report-puro.md -o keller-branding-report.pdf
 - Respect Spanish grammar and orthography rules
 
 ### Handling Special Characters
+
 - The repository uses Unicode characters for branding (•K e l £ ə r•)
 - Preserve exact character encoding and formatting
 - Test special characters in different formats (Markdown, PDF, HTML)
 
 ### Documentation Generation
+
 - Multiple format variants exist for compatibility:
   - `keller-branding-report.md`: HTML-enhanced visual version
   - `keller-branding-report-puro.md`: Pure Markdown (maximum compatibility)
@@ -162,8 +180,9 @@ pandoc keller-branding-report-puro.md -o keller-branding-report.pdf
 - Use Pandoc for generating binary formats from Markdown source
 
 ## References
-- GitKraken CLI upstream: https://github.com/gitkraken/gk-cli
-- Keller website: https://kelleretoro.com
+
+- GitKraken CLI upstream: <https://github.com/gitkraken/gk-cli>
+- Keller website: <https://kelleretoro.com>
 - Installation guides in `/docs/installation.md`
 - Troubleshooting in `README.md` (browser auth issues, Oh-My-Zsh conflicts, macOS security)
 

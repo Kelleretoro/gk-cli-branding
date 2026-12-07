@@ -29,7 +29,7 @@ jobs:
   attest-documents:
     name: Attest Documentation
     runs-on: ubuntu-latest
-    
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -38,7 +38,7 @@ jobs:
         run: |
           echo "📄 Documentos principales:"
           ls -la *.md *.html *.pdf *.json *.jsonc 2>/dev/null || echo "Algunos tipos no encontrados"
-          
+
       - name: Attest branding documents
         uses: actions/attest-build-provenance@v2
         with:

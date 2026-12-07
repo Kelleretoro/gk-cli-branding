@@ -34,7 +34,7 @@ Este Código de Conducta aplica tanto dentro de los espacios del proyecto como e
 
 ## Aplicación
 
-Los casos de comportamiento abusivo, acosador o de otra manera inaceptable pueden ser reportados contactando al equipo del proyecto en **rojort.os@kelleretoro.com**. Todas las quejas serán revisadas e investigadas y resultarán en una respuesta que se considere necesaria y apropiada a las circunstancias. El equipo del proyecto está obligado a mantener confidencialidad con respecto al reportero de un incidente.
+Los casos de comportamiento abusivo, acosador o de otra manera inaceptable pueden ser reportados contactando al equipo del proyecto en **<rojort.os@kelleretoro.com>**. Todas las quejas serán revisadas e investigadas y resultarán en una respuesta que se considere necesaria y apropiada a las circunstancias. El equipo del proyecto está obligado a mantener confidencialidad con respecto al reportero de un incidente.
 
 ## Atribución
 
@@ -46,6 +46,6 @@ Los administradores del proyecto revisarán y tomarán acción sobre conductas q
 
 ## Recursos adicionales
 
-- [Contributor Covenant](https://www.contributor-covenant.org/es/version/2/0/code_of_conduct.html)
+* [Contributor Covenant](https://www.contributor-covenant.org/es/version/2/0/code_of_conduct.html)
 
 Gracias por contribuir de manera positiva.

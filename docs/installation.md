@@ -3,6 +3,7 @@
 ## Requisitos del Sistema
 
 ### Requisitos Mínimos
+
 * **Sistema Operativo**: Windows 10+, macOS 10.15+, Linux (Ubuntu 18.04+)
 * **Node.js**: v16.0.0 o superior
 * **Git**: v2.20.0 o superior
@@ -10,6 +11,7 @@
 * **Espacio en disco**: 100 MB
 
 ### Requisitos Recomendados
+
 * **Node.js**: v18.0.0 o superior
 * **Git**: v2.30.0 o superior
 * **Memoria RAM**: 1 GB disponible
@@ -19,22 +21,26 @@
 ### Opción 1: Instalación desde Código Fuente
 
 1. **Clona el repositorio:**
+
    ```bash
    git clone https://github.com/Kelleretoro/gk-cli-branding.git
    cd gk-cli-branding
    ```
 
 2. **Instala las dependencias:**
+
    ```bash
    npm install
    ```
 
 3. **Construye el proyecto:**
+
    ```bash
    npm run build
    ```
 
 4. **Instala globalmente:**
+
    ```bash
    npm install -g .
    ```
@@ -57,11 +63,13 @@ gk --help
 ## Configuración Inicial
 
 1. **Autenticación:**
+
    ```bash
    gk auth login
    ```
 
 2. **Configurar proveedores:**
+
    ```bash
    gk provider config github
    gk provider config jira
@@ -74,6 +82,7 @@ gk --help
 **Causa**: El binario no está en el PATH del sistema.
 
 **Solución**:
+
 ```bash
 # Verificar instalación global de npm
 npm list -g --depth=0 | grep gk-cli
@@ -87,6 +96,7 @@ npm install -g .
 **Causa**: Permisos insuficientes para instalación global.
 
 **Solución**:
+
 ```bash
 sudo npm install -g .
 ```
@@ -100,8 +110,9 @@ sudo npm install -g .
 ## Próximos Pasos
 
 Una vez instalado, continúa con:
+
 * [Guía de Inicio Rápido](./quick-start.md)
 * [Configuración Avanzada](./configuration.md)
 
 ---
-**Contacto**: rojort.os@kelleretoro.com | **Website**: kelleretoro.com
+**Contacto**: <rojort.os@kelleretoro.com> | **Website**: kelleretoro.com

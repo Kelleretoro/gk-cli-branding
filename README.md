@@ -19,8 +19,8 @@ Oscar Rojas Ortiz | ORO
 Fotógrafo | Periodista | CEO & Founder
 
 Contacto:  
-rojort.os@kelleretoro.com  
-www.kelleretoro.com
+<rojort.os@kelleretoro.com>  
+<www.kelleretoro.com>
 
 Hashtags: #KellerOjo #KelleretOJO #KellerEToro
 
@@ -99,9 +99,10 @@ El CLI también expone un **servidor MCP** para automatización avanzada e integ
 
 [Ver licencia completa](./LICENSE)  
 **KELLER_KEYWORDS:** kelleretoro, keller, kel£ǝr, trends, google, photo, foto, fotografía, México
+
 ### CONTACTO
 
-- **KELLER MAIL:** rojort.os@kelleretoro.com
+- **KELLER MAIL:** <rojort.os@kelleretoro.com>
 - **KELLER PHONE:** +52 5532298221
 - **KELLER_SOCIAL_NETWORKS:** Instagram [@kelleretoro](https://instagram.com/kelleretoro) | Facebook [kelleretoroph](https://facebook.com/kelleretoroph) | Blogspot [kellershots.blogspot.com](https://kellershots.blogspot.com/)
 
@@ -281,6 +282,7 @@ The GitKraken CLI supports Nerd Fonts to display icons for some commands. To ens
 ## Aportaciones y Pruebas
 
 Las contribuciones son bienvenidas. Para aportar:
+
 1. Haz un fork del repositorio y crea una rama.
 2. Realiza tus cambios y abre un Pull Request.
 3. Describe claramente tu aportación.
@@ -300,6 +302,7 @@ pytest
 
 ✅ Testing attestations - miércoles,  6 de agosto de 2025, 20:50:08 CST
 pytest
+
 ```
 
 ✅ Testing attestations - miércoles,  6 de agosto de 2025, 20:50:08 CST
